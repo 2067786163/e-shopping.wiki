@@ -1,4 +1,4 @@
-# Welcome to the e-shopping wiki!
+#  Weekly meetings for Iteration 1, 2, and 3
 
 ## Introduction
 This is our agile project,our group is (no. 44)
@@ -8,13 +8,13 @@ This is our agile project,our group is (no. 44)
 
 ## Stakeholder register
 
+## Gantt chart
 
-## Personal
+## GitHub boards
 
+## Resource Requirement List
 
-## Resource list
+##  Risk Register
 
-|Name  |  |
-|--|--|
-|  |  |
+## User Acceptance Test Results template
 
