@@ -1,13 +1,10 @@
 #  Weekly meetings for Iteration 1, 2, and 3
 
 ## Introduction
-This is our agile project,our group is (no. 44)
-* Margaret
-* Elaine
-* Jane
+
 
 ## Stakeholder register
-
+file:///C:/Users/hyl/Desktop/group%2044.html
 ## Gantt chart
 
 ## GitHub boards
