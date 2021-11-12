@@ -1,4 +1,4 @@
-#  Weekly meetings for Iteration 1, 2, and 3
+##  Weekly meetings for Iteration 1, 2, and 3
 
 ## Introduction
 
