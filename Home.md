@@ -4,7 +4,7 @@
 
 
 ## Stakeholder register
-file:///C:/Users/86135/Documents/WeChat%20Files/wxid_jrt0pha795zt22/FileStorage/File/2021-11/group%2044.html
+
 ## Gantt chart
 
 ## GitHub boards
