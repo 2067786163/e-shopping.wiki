@@ -1,23 +1,4 @@
-<html xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:x="urn:schemas-microsoft-com:office:excel" xmlns="http://www.w3.org/TR/REC-html40">
- <head>
-  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-  <meta name="ProgId" content="Excel.Sheet">
-  <meta name="Generator" content="WPS Office ET">
-  <!--[if gte mso 9]>
-   <xml>
-    <o:DocumentProperties>
-     <o:Author>jnesis</o:Author>
-     <o:Created>2020-04-07T10:49:00</o:Created>
-     <o:LastAuthor>*^_^*迷茫的四季~\(≧▽≦</o:LastAuthor>
-     <o:LastSaved>2021-11-13T17:35:39</o:LastSaved>
-    </o:DocumentProperties>
-    <o:CustomDocumentProperties>
-     <o:KSOProductBuildVer dt:dt="string">2052-11.1.0.11045</o:KSOProductBuildVer>
-     <o:ICV dt:dt="string">CDB692496ADA47869E58C8EE4FADD386</o:ICV>
-    </o:CustomDocumentProperties>
-   </xml>
-  <![endif]-->
-  <style>
+
 <!-- @page
 	{margin:0.75in 0.70in 0.75in 0.70in;
 	mso-header-margin:0.30in;
